@@ -43,8 +43,25 @@
   {
    "symbol": "MNDR",
    "added": "2026-11-28"
+  },
+  {
+   "symbol": "DDC",
+   "added": "2026-12-01"
+  },
+  {
+   "symbol": "SMMT",
+   "added": "2026-12-01"
+  },
+  {
+   "symbol": "DOGZ",
+   "added": "2026-12-01"
   }
  ],
- "updated": "2026-11-28T03:23:13+00:00",
- "frd_watch": []
+ "updated": "2026-12-01T10:01:11+00:00",
+ "frd_watch": [
+  {
+   "symbol": "RETO",
+   "added": "2026-11-30"
+  }
+ ]
 }
