@@ -45,19 +45,23 @@
    "added": "2026-11-28"
   },
   {
-   "symbol": "DDC",
-   "added": "2026-12-01"
+   "symbol": "EZGO",
+   "added": "2026-12-02"
   },
   {
-   "symbol": "SMMT",
-   "added": "2026-12-01"
+   "symbol": "VGAS",
+   "added": "2026-12-02"
   },
   {
-   "symbol": "DOGZ",
-   "added": "2026-12-01"
+   "symbol": "TWG",
+   "added": "2026-12-02"
+  },
+  {
+   "symbol": "AIXI",
+   "added": "2026-12-02"
   }
  ],
- "updated": "2026-12-01T10:01:11+00:00",
+ "updated": "2026-12-02T16:53:52+00:00",
  "frd_watch": [
   {
    "symbol": "RETO",
