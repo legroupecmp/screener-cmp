@@ -1,22 +1,6 @@
 {
  "watch": [
   {
-   "symbol": "NXAT",
-   "added": "2026-11-21"
-  },
-  {
-   "symbol": "MEDS",
-   "added": "2026-11-21"
-  },
-  {
-   "symbol": "MSS",
-   "added": "2026-11-21"
-  },
-  {
-   "symbol": "LVWR",
-   "added": "2026-11-21"
-  },
-  {
    "symbol": "BGLC",
    "added": "2026-11-26"
   },
@@ -71,9 +55,17 @@
   {
    "symbol": "EVRL",
    "added": "2026-12-05"
+  },
+  {
+   "symbol": "CHGA",
+   "added": "2026-12-08"
+  },
+  {
+   "symbol": "WFF",
+   "added": "2026-12-08"
   }
  ],
- "updated": "2026-12-05T02:57:41+00:00",
+ "updated": "2026-12-08T07:11:00+00:00",
  "frd_watch": [
   {
    "symbol": "RETO",
