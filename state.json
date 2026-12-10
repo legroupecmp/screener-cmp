@@ -57,15 +57,23 @@
    "added": "2026-12-05"
   },
   {
-   "symbol": "MYND",
-   "added": "2026-12-09"
+   "symbol": "FAMI",
+   "added": "2026-12-10"
   },
   {
-   "symbol": "MYSE",
-   "added": "2026-12-09"
+   "symbol": "XHG",
+   "added": "2026-12-10"
+  },
+  {
+   "symbol": "DTSS",
+   "added": "2026-12-10"
+  },
+  {
+   "symbol": "MOBX",
+   "added": "2026-12-10"
   }
  ],
- "updated": "2026-12-09T05:57:27+00:00",
+ "updated": "2026-12-10T09:49:42+00:00",
  "frd_watch": [
   {
    "symbol": "RETO",
