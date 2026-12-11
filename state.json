@@ -1,22 +1,6 @@
 {
  "watch": [
   {
-   "symbol": "BGLC",
-   "added": "2026-11-26"
-  },
-  {
-   "symbol": "TOPP",
-   "added": "2026-11-26"
-  },
-  {
-   "symbol": "NRSN",
-   "added": "2026-11-26"
-  },
-  {
-   "symbol": "RAYA",
-   "added": "2026-11-26"
-  },
-  {
    "symbol": "DCX",
    "added": "2026-11-28"
   },
@@ -57,27 +41,14 @@
    "added": "2026-12-05"
   },
   {
-   "symbol": "FAMI",
-   "added": "2026-12-10"
+   "symbol": "CNEY",
+   "added": "2026-12-11"
   },
   {
-   "symbol": "XHG",
-   "added": "2026-12-10"
-  },
-  {
-   "symbol": "DTSS",
-   "added": "2026-12-10"
-  },
-  {
-   "symbol": "MOBX",
-   "added": "2026-12-10"
+   "symbol": "PDC",
+   "added": "2026-12-11"
   }
  ],
- "updated": "2026-12-10T09:49:42+00:00",
- "frd_watch": [
-  {
-   "symbol": "RETO",
-   "added": "2026-11-30"
-  }
- ]
+ "updated": "2026-12-11T10:58:27+00:00",
+ "frd_watch": []
 }
