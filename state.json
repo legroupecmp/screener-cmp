@@ -41,14 +41,18 @@
    "added": "2026-12-05"
   },
   {
-   "symbol": "CNEY",
-   "added": "2026-12-11"
+   "symbol": "CABO",
+   "added": "2026-12-12"
   },
   {
-   "symbol": "PDC",
-   "added": "2026-12-11"
+   "symbol": "GNLN",
+   "added": "2026-12-12"
+  },
+  {
+   "symbol": "XTLB",
+   "added": "2026-12-12"
   }
  ],
- "updated": "2026-12-11T10:58:27+00:00",
+ "updated": "2026-12-12T11:16:33+00:00",
  "frd_watch": []
 }
