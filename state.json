@@ -1,18 +1,6 @@
 {
  "watch": [
   {
-   "symbol": "DCX",
-   "added": "2026-11-28"
-  },
-  {
-   "symbol": "POM",
-   "added": "2026-11-28"
-  },
-  {
-   "symbol": "MNDR",
-   "added": "2026-11-28"
-  },
-  {
    "symbol": "EZGO",
    "added": "2026-12-02"
   },
@@ -51,8 +39,12 @@
   {
    "symbol": "XTLB",
    "added": "2026-12-12"
+  },
+  {
+   "symbol": "AUUD",
+   "added": "2026-12-15"
   }
  ],
- "updated": "2026-12-12T11:16:33+00:00",
+ "updated": "2026-12-15T15:31:16+00:00",
  "frd_watch": []
 }
