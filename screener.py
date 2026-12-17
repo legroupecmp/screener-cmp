@@ -342,57 +342,94 @@ def run():
 
 
 # ================================== HTML =======================================
-# Style repris du CMP Journal : bandeau marine, fond crème, cartes blanches, titres en Playfair Display.
+# Thème Groupe CMP : fond blanc cassé bleuté, noir bleuté, accent bleu vif. Cormorant Garamond + DM Sans.
+# Aucun vert ni or. Rouge #C4553D seulement pour le baissier / les erreurs.
+LOGO_DATA_URI = "data:image/png;base64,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"
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&'
-         'family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&'
+         'family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">')
 
 CSS = """
-:root{--navy:#1a2744;--cream:#f5f0e8;--green:#1a7a4a;--red:#b23a2e;--mut:#7a8599;--blue:#2d4a8a;--bd:#ece7de}
+:root{--navy:#0A1020;--navy2:#141C36;--accent:#2457F5;--accent-l:#7FA2FF;--silver:#AEB7C6;--line:#DDE3EE;
+--bg:#F5F7FB;--alt:#E8ECF5;--ink:#0F1626;--sec:#4B566B;--red:#C4553D;--logo:#284F95}
 *{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--navy);font:15px/1.5 'Lato',system-ui,sans-serif}
-.wm{position:fixed;inset:0;background:url(logo.png) center 38%/560px no-repeat;opacity:.07;pointer-events:none}
-.top{position:relative;background:var(--navy);color:#fff;padding:0 28px;height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font:500 22px 'Playfair Display',Georgia,serif}
-.brand small{font:700 11px 'Lato',sans-serif;letter-spacing:.18em;color:#8c97b2;margin-left:14px;text-transform:uppercase}
-.sync{font-size:12px;color:#aab3c8;white-space:nowrap}
-.sync:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#4fb286;margin-right:7px}
-nav.tabs{position:relative;background:#fff;border-bottom:1px solid var(--bd);padding:0 22px;display:flex;gap:4px;overflow-x:auto}
-.tab{background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font:700 12px 'Lato',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:22px 18px 18px;cursor:pointer;white-space:nowrap}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 'DM Sans',system-ui,sans-serif}
+.top{background:var(--bg);border-bottom:1px solid var(--line);padding:0 32px;height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:600 23px 'Cormorant Garamond',Georgia,serif;color:var(--navy)}
+.brand b{color:var(--logo);font-weight:600}
+.brand small{font:500 10.5px 'DM Sans',sans-serif;letter-spacing:.2em;color:var(--sec);margin-left:14px;text-transform:uppercase}
+.sync{font-size:12px;color:var(--sec);white-space:nowrap}
+.sync:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:7px}
+nav.tabs{background:#fff;border-bottom:1px solid var(--line);padding:0 26px;display:flex;gap:4px;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:2px solid transparent;color:var(--sec);font:700 12px 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:20px 18px 16px;cursor:pointer;white-space:nowrap}
 .tab:hover{color:var(--navy)}
-.tab.on{color:var(--navy);border-bottom-color:var(--navy)}
-.badge{display:inline-block;min-width:20px;padding:1px 7px;margin-left:8px;border-radius:10px;background:#eef0f4;color:var(--mut);font-size:11px;letter-spacing:0}
+.tab.on{color:var(--navy);border-bottom-color:var(--accent)}
+.badge{display:inline-block;min-width:20px;padding:1px 7px;margin-left:8px;border-radius:10px;background:var(--alt);color:var(--sec);font-size:11px;letter-spacing:0}
 .tab.on .badge{background:var(--navy);color:#fff}
-main{position:relative;max-width:1180px;margin:0 auto;padding:26px 28px 70px}
-.pill{display:inline-block;background:#fff;border:1px solid #cdd0d6;color:var(--blue);border-radius:20px;padding:6px 16px;font:700 11px 'Lato',sans-serif;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 1px 3px rgba(26,39,68,.06)}
-h1{font:400 34px/1.2 'Playfair Display',Georgia,serif;margin:22px 0 4px}
-.lead{color:var(--mut);margin:0 0 22px}
+.hero{position:relative;overflow:hidden;background:var(--navy);border-bottom:4px solid var(--accent)}
+.hero:before{content:"";position:absolute;top:0;right:0;bottom:0;width:44%;background:var(--navy2)}
+.hero .in{position:relative;max-width:1180px;margin:0 auto;padding:44px 32px 46px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.kicker{font:500 11px 'DM Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--accent-l)}
+.rule{width:160px;height:1px;background:var(--accent-l);opacity:.7;margin:12px 0 22px}
+h1{font:500 56px/1.02 'Cormorant Garamond',Georgia,serif;margin:0;color:var(--bg)}
+h1 em{display:block;font-style:italic;font-weight:500;color:var(--accent-l)}
+.lead{color:var(--silver);margin:18px 0 0;max-width:560px}
+.motif{flex:none;width:240px;height:156px}
+.body{max-width:1180px;margin:0 auto;padding:28px 32px 10px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:18px}
-.stat,.card{background:#fff;border-radius:14px;box-shadow:0 2px 12px rgba(26,39,68,.07);border:1px solid rgba(26,39,68,.04)}
-.stat{padding:18px 20px}
-.stat .k{font:700 11px 'Lato',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.stat .v{font:400 32px/1.25 'Playfair Display',Georgia,serif;margin:2px 0}
-.stat .s{font-size:12px;color:var(--mut)}
+.stat,.card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 8px rgba(10,16,32,.05)}
+.stat{padding:18px 20px;border-top:3px solid var(--accent)}
+.stat .k{font:700 11px 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.stat .v{font:500 38px/1.15 'Cormorant Garamond',Georgia,serif;color:var(--navy);margin:2px 0}
+.stat .v.up{color:var(--accent)}.stat .v.dn{color:var(--red)}
+.stat .s{font-size:12px;color:var(--sec)}
 .card{padding:22px 24px;margin-bottom:18px}
-.card h2{font:700 13px 'Lato',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0 0 4px}
-.hint{color:var(--mut);font-size:13px;margin:0 0 14px}
-.crit{font-size:13px;color:var(--mut);line-height:1.7}
+.card h2{font:700 12px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.hint{color:var(--sec);font-size:13px;margin:0 0 14px}
+.crit{font-size:13px;color:var(--sec);line-height:1.75}
 .crit b{color:var(--navy)}
-.wrap{overflow-x:auto;margin-top:10px}
+.wrap{overflow-x:auto;margin-top:10px;border:1px solid var(--line);border-radius:10px}
 table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
-th,td{padding:10px 14px 10px 0;text-align:left;border-bottom:1px solid var(--bd)}
-th{font:700 11px 'Lato',sans-serif;color:var(--mut);text-transform:uppercase;letter-spacing:.12em}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font:700 11px 'DM Sans',sans-serif;text-transform:uppercase;letter-spacing:.12em;border-bottom:0}
 tr:last-child td{border-bottom:0}
-a{color:var(--blue);font-weight:700;text-decoration:none}
+tr:nth-child(odd) td{background:var(--alt)}
+a{color:var(--accent);font-weight:700;text-decoration:none}
 a:hover{text-decoration:underline}
-.up{color:var(--green)}.dn{color:var(--red)}
-.empty{color:var(--mut);text-align:center;padding:20px 0}
-tr.sig td{background:#edf5f1}tr.red td{background:#faeceb}
-tr.sig td:first-child,tr.red td:first-child{padding-left:12px}
-.why{color:var(--mut);white-space:normal}
-@media(max-width:640px){.top,nav.tabs{padding-left:16px;padding-right:16px}main{padding:20px 16px 60px}h1{font-size:28px}.card{padding:18px 16px}.sync{display:none}}
+.up{color:var(--accent)}.dn{color:var(--red)}
+.empty{color:var(--sec);text-align:center;padding:20px 0}
+tr.sig td{background:#E1E9FE}tr.red td{background:#F6E5E0}
+.why{color:var(--sec);white-space:normal}
+footer.foot{max-width:1180px;margin:14px auto 0;padding:20px 32px 38px;border-top:1px solid var(--silver);display:flex;align-items:center;gap:18px}
+footer.foot img{height:58px;width:auto;display:block}
+footer.foot p{margin:0;font-size:12px;color:var(--sec)}
+@media(max-width:640px){.top,nav.tabs{padding-left:16px;padding-right:16px}.hero .in{padding:30px 16px 32px}.hero:before{display:none}.motif{display:none}h1{font-size:40px}.body{padding:20px 16px 6px}.card{padding:18px 16px}.sync{display:none}footer.foot{padding:18px 16px 30px}}
 """
+
+MOTIF_MCB = ('<svg class="motif" viewBox="0 0 240 156" aria-hidden="true">'
+  '<line x1="8" y1="38" x2="232" y2="38" stroke="#7FA2FF" stroke-width="1" stroke-dasharray="4 4" opacity=".7"/>'
+  '<g stroke="#7FA2FF" stroke-width="2"><line x1="30" y1="22" x2="30" y2="146"/><line x1="76" y1="62" x2="76" y2="104"/>'
+  '<line x1="106" y1="66" x2="106" y2="100"/><line x1="136" y1="64" x2="136" y2="102"/><line x1="206" y1="6" x2="206" y2="70"/></g>'
+  '<rect x="18" y="38" width="24" height="96" fill="#2457F5"/>'
+  '<rect x="66" y="74" width="20" height="22" fill="#AEB7C6"/><rect x="96" y="76" width="20" height="18" fill="#AEB7C6"/>'
+  '<rect x="126" y="74" width="20" height="20" fill="#AEB7C6"/>'
+  '<rect x="194" y="14" width="24" height="52" fill="#7FA2FF"/></svg>')
+
+MOTIF_FRD = ('<svg class="motif" viewBox="0 0 240 156" aria-hidden="true">'
+  '<g stroke="#7FA2FF" stroke-width="2"><line x1="34" y1="92" x2="34" y2="146"/><line x1="86" y1="56" x2="86" y2="120"/>'
+  '<line x1="138" y1="12" x2="138" y2="82"/><line x1="190" y1="30" x2="190" y2="110"/></g>'
+  '<rect x="24" y="104" width="20" height="34" fill="#2457F5"/><rect x="76" y="70" width="20" height="40" fill="#2457F5"/>'
+  '<rect x="128" y="24" width="20" height="46" fill="#7FA2FF"/>'
+  '<rect x="180" y="44" width="20" height="56" fill="#C4553D"/></svg>')
+
+
+def hero(tail, line1, line2, lead, motif):
+    return (f'<div class="hero"><div class="in"><div>'
+            f'<div class="kicker">Groupe CMP &nbsp;·&nbsp; Screener &nbsp;·&nbsp; {tail}</div><div class="rule"></div>'
+            f'<h1>{line1}<em>{line2}</em></h1><p class="lead">{lead}</p></div>{motif}</div></div>')
+
 
 JS = """
 (function(){var t=document.querySelectorAll('.tab'),p=document.querySelectorAll('.panel');
@@ -462,8 +499,9 @@ def panel_mcb(g):
             f"{CONSOL_MIN_LEVEL:.0%} de la plage du J1 et son plus haut<br>"
             f"<b>Cassure</b> : clôture au-dessus du plus haut du J1</div>")
     return (
-        '<span class="pill">📊 Screener</span><h1>Mid Candle Breakout</h1>'
-        '<p class="lead">Small caps : J1 à gros volume, consolidation à volume bas, cassure du haut du J1</p>'
+        hero("Mid Candle Breakout", "Mid Candle", "Breakout",
+             "Small caps : J1 à gros volume, consolidation à volume bas, cassure du haut du J1", MOTIF_MCB)
+        + '<div class="body">'
         + stats([("En consolidation", len(g["consol"]), "à surveiller demain", ""),
                  ("Cassures récentes", len(g["cassure"]), "clôture au-dessus du haut du J1", "up" if g["cassure"] else ""),
                  ("Nouveaux J1", len(g["run"]), "en attente de consolidation", ""),
@@ -478,7 +516,8 @@ def panel_mcb(g):
                       "Clôture", "Vol cassure", "Plafond conso / Haut J1"], cass))
         + card("Nouveaux J1", "En attente de consolidation.",
                table(["Ticker", "J1", "Move J1", "Vol J1", "Jours gros vol", "Dernière clôture", "Milieu J1", "Haut J1"], runs))
-        + card("Invalidés", "", table(["Ticker", "J1", "Raison"], inv)))
+        + card("Invalidés", "", table(["Ticker", "J1", "Raison"], inv))
+        + '</div>')
 
 
 def panel_frd(g):
@@ -503,8 +542,9 @@ def panel_frd(g):
             f"<b>First Red Day</b> : un jour clôture sous l'ouverture de la veille</div>")
     gl = f"Gain {FRD_RUN_DAYS} j"
     return (
-        '<span class="pill">📊 Screener</span><h1>First Red Day</h1>'
-        f'<p class="lead">Small caps : course de {FRD_RUN_DAYS} jours (+{FRD_MIN_GAIN_PCT} %), puis premier jour sous l\'ouverture de la veille</p>'
+        hero("First Red Day", "First Red", "Day",
+             f"Small caps : course de {FRD_RUN_DAYS} jours (+{FRD_MIN_GAIN_PCT} %), puis premier jour sous l'ouverture de la veille", MOTIF_FRD)
+        + '<div class="body">'
         + stats([("Nouveaux candidats", len(g["new"]), "entrés aujourd'hui", "up" if g["new"] else ""),
                  ("En surveillance", len(g["watch"]), "pas encore de First Red Day", ""),
                  ("FRD aujourd'hui", today_frd, "premier jour rouge ce soir", "dn" if today_frd else ""),
@@ -517,25 +557,25 @@ def panel_frd(g):
                       "Vs le haut", "Jours"], watch))
         + card("First Red Day déjà eu lieu", "Les lignes en rouge sont celles dont le First Red Day s'est produit aujourd'hui.",
                table(["Ticker", "Entré le", gl, "Date FRD", "Clôture FRD", "Ouverture veille", "Haut de la course",
-                      "Recul vs le haut", "Volume FRD"], done)))
+                      "Recul vs le haut", "Volume FRD"], done))
+        + '</div>')
 
 
 def page(mcb, frd, updated):
     upd = datetime.fromisoformat(updated).strftime("%Y-%m-%d %H:%M UTC")
-    wm = '<div class="wm"></div>' if (ROOT / "docs" / "logo.png").exists() else ""
     return f"""<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>CMP Screener</title>
-{FONTS}<style>{CSS}</style></head><body>{wm}
-<header class="top"><div class="brand">CMP Screener<small>Small caps</small></div>
+{FONTS}<style>{CSS}</style></head><body>
+<header class="top"><div class="brand">Groupe <b>CMP</b><small>Screener · Small caps</small></div>
 <div class="sync">Mis à jour {upd}</div></header>
 <nav class="tabs" role="tablist">
 <button class="tab on" data-t="mcb">Mid Candle Breakout<span class="badge">{len(mcb['consol'])}</span></button>
 <button class="tab" data-t="frd">First Red Day<span class="badge">{len(frd['new']) + len(frd['watch'])}</span></button>
 </nav>
-<main>
 <section id="mcb" class="panel">{panel_mcb(mcb)}</section>
 <section id="frd" class="panel" hidden>{panel_frd(frd)}</section>
-</main>
+<footer class="foot"><img src="{LOGO_DATA_URI}" alt="Groupe C.M.P">
+<p>Outil à visée éducative uniquement — ne constitue pas une recommandation d'investissement.</p></footer>
 <script>{JS}</script>
 </body></html>"""
 
