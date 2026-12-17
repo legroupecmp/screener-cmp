@@ -1,22 +1,6 @@
 {
  "watch": [
   {
-   "symbol": "EZGO",
-   "added": "2026-12-02"
-  },
-  {
-   "symbol": "VGAS",
-   "added": "2026-12-02"
-  },
-  {
-   "symbol": "TWG",
-   "added": "2026-12-02"
-  },
-  {
-   "symbol": "AIXI",
-   "added": "2026-12-02"
-  },
-  {
    "symbol": "FGL",
    "added": "2026-12-03"
   },
@@ -39,8 +23,20 @@
   {
    "symbol": "XTLB",
    "added": "2026-12-12"
+  },
+  {
+   "symbol": "CSAI",
+   "added": "2026-12-17"
+  },
+  {
+   "symbol": "LIDR",
+   "added": "2026-12-17"
+  },
+  {
+   "symbol": "SEGG",
+   "added": "2026-12-17"
   }
  ],
- "updated": "2026-12-16T09:32:39+00:00",
+ "updated": "2026-12-17T00:37:16+00:00",
  "frd_watch": []
 }
