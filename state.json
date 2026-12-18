@@ -1,14 +1,6 @@
 {
  "watch": [
   {
-   "symbol": "FGL",
-   "added": "2026-12-03"
-  },
-  {
-   "symbol": "QXL",
-   "added": "2026-12-03"
-  },
-  {
    "symbol": "EVRL",
    "added": "2026-12-05"
   },
@@ -23,8 +15,20 @@
   {
    "symbol": "XTLB",
    "added": "2026-12-12"
+  },
+  {
+   "symbol": "WIMI",
+   "added": "2026-12-18"
+  },
+  {
+   "symbol": "VBIO",
+   "added": "2026-12-18"
+  },
+  {
+   "symbol": "BNKK",
+   "added": "2026-12-18"
   }
  ],
- "updated": "2026-12-17T01:50:48+00:00",
+ "updated": "2026-12-18T00:50:57+00:00",
  "frd_watch": []
 }
