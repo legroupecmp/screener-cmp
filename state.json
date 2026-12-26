@@ -27,9 +27,17 @@
   {
    "symbol": "TKLF",
    "added": "2026-12-19"
+  },
+  {
+   "symbol": "CLRB",
+   "added": "2026-12-26"
+  },
+  {
+   "symbol": "WNW",
+   "added": "2026-12-26"
   }
  ],
- "updated": "2026-12-25T01:29:29+00:00",
+ "updated": "2026-12-26T01:25:56+00:00",
  "frd_watch": [
   {
    "symbol": "JUNS",
